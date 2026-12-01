@@ -63,7 +63,7 @@ const NavbarCentered = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarCente
               <img
                 src={logoImageSrc}
                 alt={logo}
-                className="h-10 md:h-12 w-auto object-contain brightness-0 invert opacity-95 transition-opacity hover:opacity-100"
+                className="h-12 md:h-16 max-h-[85%] w-auto object-contain brightness-0 invert opacity-95 transition-opacity hover:opacity-100"
               />
             ) : (
               <span className="text-xl font-medium text-background">{logo}</span>
