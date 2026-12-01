@@ -51,6 +51,26 @@ export default function HomePage() {
             description="See the transformations our clients experience with our neurotoxin and filler treatments."
             items={[
               {
+                treatment: "Juvederm Lip Enhancement",
+                detail: "1 session · Natural Volume & Definition",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796166918361-n7adhmqs.jpg",
+              },
+              {
+                treatment: "Lip Filler Transformation",
+                detail: "1 session · Balanced Symmetry",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796166918362-0vls9gpr.jpg",
+              },
+              {
+                treatment: "Xeomin Forehead Smoothing",
+                detail: "1 session · 2 weeks post-treatment",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796166918362-49h12zvr.jpg",
+              },
+              {
+                treatment: "Xeomin Glabella & Brow Lift",
+                detail: "1 session · 1 week post-treatment",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796166918363-gk83057h.jpg",
+              },
+              {
                 treatment: "Xeomin Brow Lift",
                 detail: "1 session · 2 weeks",
                 beforeSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/results/before-1.webp",

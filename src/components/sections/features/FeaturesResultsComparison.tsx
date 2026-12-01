@@ -7,8 +7,9 @@ import { cls } from "@/lib/utils";
 type ResultItem = {
   treatment: string;
   detail: string;
-  beforeSrc: string;
-  afterSrc: string;
+  beforeSrc?: string;
+  afterSrc?: string;
+  imageSrc?: string;
 };
 
 interface FeaturesResultsComparisonProps {
@@ -80,16 +81,24 @@ const FeaturesResultsComparison = ({
             <div className="flex w-max animate-marquee-horizontal" style={{ animationDuration: "60s" }}>
               {duplicated.map((item, i) => (
                 <div key={i} className="shrink-0 w-80 md:w-120 2xl:w-140 mb-10 mr-3 md:mr-5 flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-                  <div className="relative flex w-full aspect-3/2">
-                    <div className="relative overflow-hidden w-1/2 rounded-l-lg rounded-r-none">
-                      <ImageOrVideo imageSrc={item.beforeSrc} className="absolute inset-0 object-cover w-full h-full rounded-l rounded-r-none" />
-                      <ImageLabel text="Before" side="left" />
-                    </div>
-                    <div className="absolute z-10 left-1/2 top-0 bottom-0 w-0.5 bg-background -translate-x-1/2" />
-                    <div className="relative overflow-hidden w-1/2 rounded-r-lg rounded-l-none">
-                      <ImageOrVideo imageSrc={item.afterSrc} className="absolute inset-0 object-cover w-full h-full rounded-r rounded-l-none" />
-                      <ImageLabel text="After" side="right" />
-                    </div>
+                  <div className={cls("relative flex w-full", item.imageSrc ? "aspect-3/4" : "aspect-3/2")}>
+                    {item.imageSrc ? (
+                      <div className="relative overflow-hidden w-full h-full rounded-lg">
+                        <ImageOrVideo imageSrc={item.imageSrc} className="absolute inset-0 object-cover w-full h-full rounded-lg" />
+                      </div>
+                    ) : (
+                      <>
+                        <div className="relative overflow-hidden w-1/2 rounded-l-lg rounded-r-none">
+                          <ImageOrVideo imageSrc={item.beforeSrc || ""} className="absolute inset-0 object-cover w-full h-full rounded-l rounded-r-none" />
+                          <ImageLabel text="Before" side="left" />
+                        </div>
+                        <div className="absolute z-10 left-1/2 top-0 bottom-0 w-0.5 bg-background -translate-x-1/2" />
+                        <div className="relative overflow-hidden w-1/2 rounded-r-lg rounded-l-none">
+                          <ImageOrVideo imageSrc={item.afterSrc || ""} className="absolute inset-0 object-cover w-full h-full rounded-r rounded-l-none" />
+                          <ImageLabel text="After" side="right" />
+                        </div>
+                      </>
+                    )}
                   </div>
                   <div className="flex flex-col gap-1 p-3 xl:p-3.5 2xl:p-4">
                     <h4 className="truncate text-2xl font-semibold leading-snug">
