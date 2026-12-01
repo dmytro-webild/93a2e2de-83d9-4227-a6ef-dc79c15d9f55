@@ -7,7 +7,7 @@ import HeroOverlayMarquee from "@/components/sections/hero/HeroOverlayMarquee";
 import ServicesPricingCards from "@/components/sections/pricing/ServicesPricingCards";
 import FeaturesResultsComparison from "@/components/sections/features/FeaturesResultsComparison";
 import TestimonialTrustCard from "@/components/sections/testimonial/TestimonialTrustCard";
-import TeamOverlayCardsGrid from "@/components/sections/team/TeamOverlayCardsGrid";
+import AboutPractitioner from "@/components/sections/about/AboutPractitioner";
 import FaqSimple from "@/components/sections/faq/FaqSimple";
 import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterSimpleCard from "@/components/sections/footer/FooterSimpleCard";
@@ -24,7 +24,7 @@ export default function MedSpaTemplate() {
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Results", href: "#results" },
-            { name: "Team", href: "#team" },
+            { name: "About", href: "#about" },
             { name: "Contact", href: "#contact" },
           ]}
           ctaButton={{ text: "Book Now", href: "#contact" }}
@@ -35,20 +35,20 @@ export default function MedSpaTemplate() {
             textAnimation="fade-blur"
             tag="Aesthetic Medicine"
             title="Where Science Meets Beauty"
-            description="Advanced aesthetic treatments in a serene, luxurious setting. Our board-certified specialists deliver natural-looking results tailored to you."
+            description="Advanced aesthetic treatments in a serene, luxurious setting. Personalized neurotoxin and filler treatments delivered with precision and care by Ana Rodriguez, LVN."
             primaryButton={{ text: "Book an Appointment", href: "#contact" }}
             secondaryButton={{ text: "(555) 320-8800", href: "tel:5553208800" }}
             imageSrc="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796163260505-0sn2z7q8.png"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
               "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
-              "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp",
+              "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
             ]}
             avatarsLabel="Trusted by 2,000+ clients"
             items={[
-              { text: "Board-Certified Specialists", icon: ShieldCheck },
+              { text: "Licensed LVN Nurse Injector", icon: ShieldCheck },
               { text: "Same-Day Appointments", icon: Clock },
-              { text: "10+ Years Experience", icon: Award },
+              { text: "Precision Aesthetic Care", icon: Award },
               { text: "Natural-Looking Results", icon: Heart },
               { text: "FDA-Approved Treatments", icon: BadgeCheck },
             ]}
@@ -116,40 +116,8 @@ export default function MedSpaTemplate() {
           />
         </div>
 
-        <div id="team" data-section="team">
-          <TeamOverlayCardsGrid
-            textAnimation="fade-blur"
-            tag="Our Team"
-            title="Meet the Experts"
-            description="Board-certified professionals dedicated to your care and confidence."
-            members={[
-              {
-                name: "Dr. Elena Vasquez",
-                role: "Founder & Medical Director",
-                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
-              },
-              {
-                name: "Emily Wright",
-                role: "Nurse Injector",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
-              },
-              {
-                name: "Maria Lopez",
-                role: "Aesthetic Nurse",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
-              },
-              {
-                name: "Dr. Natalie Kim",
-                role: "Dermatologist",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp",
-              },
-              {
-                name: "Sophie Taylor",
-                role: "Patient Coordinator",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp",
-              },
-            ]}
-          />
+        <div id="about" data-section="about">
+          <AboutPractitioner textAnimation="fade-blur" />
         </div>
 
         <div id="faq" data-section="faq">
@@ -215,10 +183,9 @@ export default function MedSpaTemplate() {
             {
               title: "Company",
               items: [
-                { label: "About Us", href: "#" },
+                { label: "About Us", href: "#about" },
                 { label: "Testimonials", href: "#testimonials" },
                 { label: "FAQ", href: "#faq" },
-                { label: "Careers", href: "#" },
               ],
             },
             {
@@ -226,7 +193,7 @@ export default function MedSpaTemplate() {
               items: [
                 { label: "(555) 320-8800", href: "tel:5553208800" },
                 { label: "hello@belleamebeautymedspa.com", href: "mailto:hello@belleamebeautymedspa.com" },
-                { label: "Beverly Hills, CA" },
+                { label: "Austin, TX & Surrounding Areas" },
               ],
             },
           ]}
