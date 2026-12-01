@@ -5,12 +5,15 @@ import { StyleProvider } from '@/components/ui/StyleProvider';
 import SiteBackgroundSlot from '@/components/ui/SiteBackgroundSlot';
 import FooterSimpleCard from "@/components/sections/footer/FooterSimpleCard";
 
+const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796164799186-s4vfexpo.png";
+
 export default function Layout() {
   return (
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarCentered
                 logo="Belle Âme Beauty Med Spa"
+                logoImageSrc={LOGO_URL}
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "Results", href: "#results" },
@@ -24,6 +27,7 @@ export default function Layout() {
       </main>
       <FooterSimpleCard
                 brand="Belle Âme Beauty Med Spa"
+                logoImageSrc={LOGO_URL}
                 tagline="You deserve to feel like you."
                 subline="Licensed LVN nurse injector | By appointment only | Mobile concierge service"
                 disclaimer="Wellness services require appropriate screening and medical eligibility. Results vary."

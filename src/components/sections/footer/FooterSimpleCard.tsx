@@ -13,6 +13,7 @@ type FooterColumn = {
 
 type FooterSimpleCardProps = {
   brand: string;
+  logoImageSrc?: string;
   tagline?: string;
   subline?: string;
   disclaimer?: string;
@@ -49,6 +50,7 @@ const FooterBottomLink = ({ label, href, onClick }: FooterLink) => {
 
 const FooterSimpleCard = ({
   brand,
+  logoImageSrc,
   tagline,
   subline,
   disclaimer,
@@ -61,7 +63,17 @@ const FooterSimpleCard = ({
       <div className="w-content-width mx-auto p-8 md:p-10 rounded-lg card flex flex-col gap-8">
         <div className="flex flex-col md:flex-row gap-8 md:gap-12 justify-between items-start">
           <div className="flex flex-col gap-3 max-w-md">
-            <h2 className="text-3xl md:text-4xl font-serif font-semibold">{brand}</h2>
+            {logoImageSrc ? (
+              <a href="/" className="inline-block">
+                <img
+                  src={logoImageSrc}
+                  alt={brand}
+                  className="h-14 md:h-16 w-auto object-contain brightness-0 opacity-90 transition-opacity hover:opacity-100"
+                />
+              </a>
+            ) : (
+              <h2 className="text-3xl md:text-4xl font-serif font-semibold">{brand}</h2>
+            )}
             {tagline && (
               <p className="text-lg md:text-xl font-serif italic text-accent font-light">
                 "{tagline}"
