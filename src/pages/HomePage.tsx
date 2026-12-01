@@ -27,10 +27,8 @@ export default function HomePage() {
             imageSrc="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796163260505-0sn2z7q8.png"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
-              "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
-              "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
             ]}
-            avatarsLabel="Trusted by 2,000+ clients"
+            avatarsLabel="Trusted Aesthetic Concierge in Austin, TX"
             items={[
               { text: "Licensed LVN Nurse Injector", icon: ShieldCheck },
               { text: "Mobile Concierge Service", icon: Clock },
