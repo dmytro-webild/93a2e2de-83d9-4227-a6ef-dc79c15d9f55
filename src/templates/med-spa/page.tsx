@@ -13,7 +13,7 @@ import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterSimpleCard from "@/components/sections/footer/FooterSimpleCard";
 import "./theme.css";
 
-const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796164799186-s4vfexpo.png";
+const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796165361295-59g81afv.png";
 
 export default function MedSpaTemplate() {
   return (
