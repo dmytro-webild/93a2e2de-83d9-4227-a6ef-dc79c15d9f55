@@ -51,7 +51,7 @@ export default function HomePage() {
               {
                 name: "Botox & Fillers",
                 role: "Smooth fine lines and restore volume",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/services/service1.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/services/service1.webp?_wi=1",
               },
               {
                 name: "Laser Skin Resurfacing",
@@ -142,11 +142,11 @@ export default function HomePage() {
             rating={5}
             author="Olivia M., Botox Client"
             avatars={[
-              { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp" },
-              { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp" },
-              { name: "Danielle K.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp" },
-              { name: "Emily T.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-1.webp" },
-              { name: "Sophia L.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp" },
+              { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp?_wi=1" },
+              { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp?_wi=1" },
+              { name: "Danielle K.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp?_wi=1" },
+              { name: "Emily T.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-1.webp?_wi=1" },
+              { name: "Sophia L.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp?_wi=1" },
             ]}
           />
         </div>
@@ -161,27 +161,27 @@ export default function HomePage() {
               {
                 name: "Dr. Elena Vasquez",
                 role: "Medical Director",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-1.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-1.webp?_wi=2",
               },
               {
                 name: "Emily Wright",
                 role: "Laser Technician",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp?_wi=2",
               },
               {
                 name: "Maria Lopez",
                 role: "Aesthetic Nurse",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp?_wi=2",
               },
               {
                 name: "Dr. Natalie Kim",
                 role: "Dermatologist",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-2.webp?_wi=2",
               },
               {
                 name: "Sophie Taylor",
                 role: "Patient Coordinator",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp",
+                imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp?_wi=2",
               },
             ]}
           />
@@ -231,7 +231,7 @@ export default function HomePage() {
             ]}
             textarea={{ name: "message", placeholder: "Tell us about your goals...", rows: 4, required: true }}
             buttonText="Request Appointment"
-            imageSrc="https://storage.googleapis.com/webild/default/templates/med-spa/services/service1.webp"
+            imageSrc="https://storage.googleapis.com/webild/default/templates/med-spa/services/service1.webp?_wi=2"
           />
         </div>
 
