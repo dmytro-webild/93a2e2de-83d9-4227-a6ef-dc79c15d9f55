@@ -9,7 +9,7 @@ export default function ServicesPricingCards({
   textAnimation?: "slide-up" | "fade-blur" | "fade";
 }) {
   const neurotoxins = [
-    { name: "Xeomin", price: "$14.00", unit: "per unit", desc: "FDA-approved pure-toxin wrinkle relaxer" },
+    { name: "Xeomin", price: "$14.00", unit: "per unit", desc: "14-day results: smoother frown lines, lifted brows & refreshed appearance" },
     { name: "Brow Lift", price: "$120.00", unit: "per treatment", desc: "Subtle arch lift to awaken eyes" },
     { name: "Mentalis", price: "$100.00", unit: "per treatment", desc: "Smooth chin dimpling & tension" },
     { name: "Depressor / DAO", price: "$86.00", unit: "per treatment", desc: "Lift downturned mouth corners" },
@@ -41,12 +41,16 @@ export default function ServicesPricingCards({
           />
 
           <TextAnimation
-            text="Personalized aesthetic treatments tailored to enhance your natural beauty with clear, upfront pricing."
+            text="Natural, refined, and confident enhancements tailored to your aesthetic goals."
             variant={textAnimation}
             gradientText={false}
             tag="p"
             className="max-w-2xl text-base md:text-lg text-muted-foreground text-balance"
           />
+
+          <div className="mt-2 p-4 rounded card bg-primary/5 border border-primary/20 max-w-2xl text-center text-sm md:text-base text-foreground font-medium">
+            Booking is through MySpaLive for concierge aesthetic services, skincare, and wellness support.
+          </div>
         </div>
 
         {/* Pricing Cards Grid */}
@@ -65,7 +69,7 @@ export default function ServicesPricingCards({
                   </span>
                 </div>
                 <p className="text-sm md:text-base text-muted-foreground">
-                  Target fine lines and restore a smooth, refreshed aesthetic with precision neurotoxin treatments.
+                  Xeomin – 14-day results: smoother frown lines, lifted brows, and a more refreshed appearance, with the goal of results that still look natural.
                 </p>
 
                 <div className="space-y-3 pt-2">
