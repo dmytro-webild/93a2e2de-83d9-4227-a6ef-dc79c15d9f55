@@ -28,11 +28,10 @@ export default function Layout() {
                   {
                     title: "Treatments",
                     items: [
-                      { label: "Botox & Fillers", href: "#services" },
-                      { label: "Laser Resurfacing", href: "#services" },
-                      { label: "Chemical Peels", href: "#services" },
-                      { label: "Microneedling", href: "#services" },
-                      { label: "Body Contouring", href: "#services" },
+                      { label: "Neurotoxins (Xeomin)", href: "#services" },
+                      { label: "Lip Flip & Brow Lift", href: "#services" },
+                      { label: "Mentalis & DAO", href: "#services" },
+                      { label: "Dermal Fillers (Juvederm)", href: "#services" },
                     ],
                   },
                   {
