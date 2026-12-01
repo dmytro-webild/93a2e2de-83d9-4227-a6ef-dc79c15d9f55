@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarCentered
-                logo="Lumière Med Spa"
+                logo="Belle Âme Beauty Med Spa"
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "Results", href: "#results" },
@@ -23,7 +23,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <FooterSimpleCard
-                brand="Lumière Med Spa"
+                brand="Belle Âme Beauty Med Spa"
                 columns={[
                   {
                     title: "Treatments",
@@ -48,12 +48,12 @@ export default function Layout() {
                     title: "Contact",
                     items: [
                       { label: "(555) 320-8800", href: "tel:5553208800" },
-                      { label: "hello@lumieremedspa.com", href: "mailto:hello@lumieremedspa.com" },
+                      { label: "hello@belleamebeautymedspa.com", href: "mailto:hello@belleamebeautymedspa.com" },
                       { label: "Beverly Hills, CA" },
                     ],
                   },
                 ]}
-                copyright="© 2026 Lumière Med Spa"
+                copyright="© 2026 Belle Âme Beauty Med Spa"
                 links={[
                   { label: "Privacy", href: "#" },
                   { label: "Terms", href: "#" },

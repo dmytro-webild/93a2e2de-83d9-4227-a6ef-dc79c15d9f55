@@ -138,7 +138,7 @@ export default function HomePage() {
         <div id="testimonials" data-section="testimonials">
           <TestimonialTrustCard
             textAnimation="fade-blur"
-            quote="The results are so natural — my friends just say I look well-rested. The team at Lumière made me feel completely comfortable from the first consultation."
+            quote="The results are so natural — my friends just say I look well-rested. The team at Belle Âme Beauty Med Spa made me feel completely comfortable from the first consultation."
             rating={5}
             author="Olivia M., Botox Client"
             avatars={[
