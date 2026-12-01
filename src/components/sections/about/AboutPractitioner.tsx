@@ -19,17 +19,17 @@ interface AboutPractitionerProps {
 
 const AboutPractitioner = ({
   tag = "About Belle Âme",
-  headline = "Where medicine meets artistry.",
+  headline = "Natural, refined, and confident enhancements.",
   bio = [
-    "As a licensed LVN Nurse Injector, my passion is helping you feel beautiful, confident, and empowered in your own skin.",
-    "Belle Âme is more than a med spa — it is a luxury experience delivered with precision, care, and integrity.",
+    "Where medicine meets artistry — as a licensed LVN Nurse Injector, my passion is helping you feel beautiful, confident, and empowered in your own skin. Belle Âme is a luxury concierge aesthetic experience delivered with precision, care, and integrity.",
+    "Booking is through MySpaLive for concierge aesthetic services, skincare, and wellness support.",
   ],
-  locationNote = "Appointments are available by request for Austin, TX and surrounding areas.",
+  locationNote = "Austin, TX and surrounding areas. Mobile concierge service available by appointment.",
   authorName = "Ana Rodriguez, LVN",
   authorRole = "Founder & Nurse Injector",
   imageSrc = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
   primaryButton = { text: "Book an Appointment", href: "#contact" },
-  secondaryButton,
+  secondaryButton = { text: "512-638-5644", href: "tel:5126385644" },
   textAnimation = "fade-blur",
 }: AboutPractitionerProps) => {
   return (

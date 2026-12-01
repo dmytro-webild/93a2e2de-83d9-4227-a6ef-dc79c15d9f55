@@ -3,6 +3,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 import TextAnimation from "@/components/ui/TextAnimation";
 import ImageOrVideo from "@/components/ui/ImageOrVideo";
 import { sendContactEmail } from "@/lib/api/email";
+import { Phone, Mail, Instagram, MapPin } from "lucide-react";
 
 type InputField = {
   name: string;
@@ -80,7 +81,7 @@ const ContactSplitForm = ({
     <section aria-label="Contact section" className="py-20">
       <div className="w-content-width mx-auto">
         <ScrollReveal variant="slide-up" className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div className="p-6 md:p-10 card rounded">
+          <div className="p-6 md:p-10 card rounded flex flex-col justify-between gap-6">
             <form onSubmit={handleSubmit} className="flex flex-col gap-6">
               <div className="flex flex-col items-center gap-2 text-center">
                 <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
@@ -92,7 +93,7 @@ const ContactSplitForm = ({
                   variant={textAnimation}
                   gradientText={true}
                   tag="h2"
-                  className="text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-balance"
+                  className="text-5xl sm:text-6xl 2xl:text-7xl leading-[1.15] font-semibold text-balance"
                 />
 
                 <TextAnimation
@@ -100,7 +101,7 @@ const ContactSplitForm = ({
                   variant={textAnimation}
                   gradientText={false}
                   tag="p"
-                  className="text-lg md:text-xl leading-snug text-balance"
+                  className="text-base sm:text-lg md:text-xl leading-snug text-balance"
                 />
               </div>
 
@@ -145,8 +146,32 @@ const ContactSplitForm = ({
             </form>
           </div>
 
-          <div className="h-100 md:h-auto card rounded overflow-hidden">
-            <ImageOrVideo imageSrc={imageSrc} videoSrc={videoSrc} className="size-full object-cover rounded" />
+          <div className="relative min-h-[400px] md:h-auto card rounded overflow-hidden flex flex-col justify-end">
+            <ImageOrVideo imageSrc={imageSrc} videoSrc={videoSrc} className="absolute inset-0 size-full object-cover rounded" />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/40 to-transparent" />
+            <div className="relative z-10 p-6 md:p-8 flex flex-col gap-4">
+              <div className="p-5 card rounded backdrop-blur-md border border-border/60 flex flex-col gap-3 shadow-lg">
+                <h3 className="text-lg font-serif font-semibold text-foreground">Contact & Service Area</h3>
+                <div className="flex flex-col gap-3 text-sm">
+                  <a href="tel:5126385644" className="flex items-center gap-3 hover:text-accent transition-colors font-medium">
+                    <Phone className="size-4 text-accent shrink-0" />
+                    <span>512-638-5644</span>
+                  </a>
+                  <a href="mailto:belleame.1231@gmail.com" className="flex items-center gap-3 hover:text-accent transition-colors font-medium">
+                    <Mail className="size-4 text-accent shrink-0" />
+                    <span>belleame.1231@gmail.com</span>
+                  </a>
+                  <a href="https://instagram.com/Belle.ame_444" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-accent transition-colors font-medium">
+                    <Instagram className="size-4 text-accent shrink-0" />
+                    <span>@Belle.ame_444</span>
+                  </a>
+                  <div className="flex items-start gap-3 text-muted-foreground pt-2.5 border-t border-border/50">
+                    <MapPin className="size-4 text-accent shrink-0 mt-0.5" />
+                    <span>Austin, TX and surrounding areas. Mobile concierge service available by appointment.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </ScrollReveal>
       </div>

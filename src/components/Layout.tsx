@@ -24,6 +24,9 @@ export default function Layout() {
       </main>
       <FooterSimpleCard
                 brand="Belle Âme Beauty Med Spa"
+                tagline="You deserve to feel like you."
+                subline="Licensed LVN nurse injector | By appointment only | Mobile concierge service"
+                disclaimer="Wellness services require appropriate screening and medical eligibility. Results vary."
                 columns={[
                   {
                     title: "Treatments",
@@ -45,8 +48,9 @@ export default function Layout() {
                   {
                     title: "Contact",
                     items: [
-                      { label: "(555) 320-8800", href: "tel:5553208800" },
-                      { label: "hello@belleamebeautymedspa.com", href: "mailto:hello@belleamebeautymedspa.com" },
+                      { label: "512-638-5644", href: "tel:5126385644" },
+                      { label: "belleame.1231@gmail.com", href: "mailto:belleame.1231@gmail.com" },
+                      { label: "@Belle.ame_444", href: "https://instagram.com/Belle.ame_444" },
                       { label: "Austin, TX & Surrounding Areas" },
                     ],
                   },

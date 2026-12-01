@@ -11,13 +11,23 @@ type FooterColumn = {
   items: FooterLink[];
 };
 
+type FooterSimpleCardProps = {
+  brand: string;
+  tagline?: string;
+  subline?: string;
+  disclaimer?: string;
+  columns: FooterColumn[];
+  copyright: string;
+  links: FooterLink[];
+};
+
 const FooterLinkItem = ({ label, href, onClick }: FooterLink) => {
   const handleClick = useButtonClick(href, onClick);
 
   return (
     <button
       onClick={handleClick}
-      className="text-base hover:opacity-75 transition-opacity cursor-pointer"
+      className="text-base hover:opacity-75 transition-opacity cursor-pointer text-left"
     >
       {label}
     </button>
@@ -30,7 +40,7 @@ const FooterBottomLink = ({ label, href, onClick }: FooterLink) => {
   return (
     <button
       onClick={handleClick}
-      className="text-sm opacity-50 hover:opacity-75 transition-opacity cursor-pointer"
+      className="text-sm opacity-50 hover:opacity-75 transition-opacity cursor-pointer text-left"
     >
       {label}
     </button>
@@ -39,25 +49,35 @@ const FooterBottomLink = ({ label, href, onClick }: FooterLink) => {
 
 const FooterSimpleCard = ({
   brand,
+  tagline,
+  subline,
+  disclaimer,
   columns,
   copyright,
   links,
-}: {
-  brand: string;
-  columns: FooterColumn[];
-  copyright: string;
-  links: FooterLink[];
-}) => {
+}: FooterSimpleCardProps) => {
   return (
     <footer data-section="footer" aria-label="Site footer" className="w-full py-20">
-      <div className="w-content-width mx-auto p-10 rounded-lg card">
-        <div className="flex flex-col md:flex-row gap-10 md:gap-0 justify-between items-start mb-10">
-          <h2 className="text-4xl font-semibold">{brand}</h2>
+      <div className="w-content-width mx-auto p-8 md:p-10 rounded-lg card flex flex-col gap-8">
+        <div className="flex flex-col md:flex-row gap-8 md:gap-12 justify-between items-start">
+          <div className="flex flex-col gap-3 max-w-md">
+            <h2 className="text-3xl md:text-4xl font-serif font-semibold">{brand}</h2>
+            {tagline && (
+              <p className="text-lg md:text-xl font-serif italic text-accent font-light">
+                "{tagline}"
+              </p>
+            )}
+            {subline && (
+              <p className="text-xs md:text-sm text-muted-foreground font-medium leading-relaxed">
+                {subline}
+              </p>
+            )}
+          </div>
 
-          <div className="w-full md:w-fit flex flex-wrap gap-y-10 md:gap-12">
+          <div className="w-full md:w-fit flex flex-wrap gap-y-8 md:gap-12">
             {columns.map((column) => (
               <div key={column.title} className="w-1/2 md:w-auto flex flex-col items-start gap-3">
-                <h3 className="text-sm opacity-50 truncate">{column.title}</h3>
+                <h3 className="text-xs uppercase tracking-wider opacity-60 font-semibold">{column.title}</h3>
                 {column.items.map((item) => (
                   <FooterLinkItem key={item.label} label={item.label} href={item.href} onClick={item.onClick} />
                 ))}
@@ -66,9 +86,17 @@ const FooterSimpleCard = ({
           </div>
         </div>
 
-        <div className="flex items-center justify-between pt-8 border-t border-foreground/20">
+        {disclaimer && (
+          <div className="pt-6 border-t border-foreground/10">
+            <p className="text-xs text-muted-foreground/80 leading-relaxed max-w-3xl">
+              {disclaimer}
+            </p>
+          </div>
+        )}
+
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-foreground/10">
           <span className="text-sm opacity-50">{copyright}</span>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-4">
             {links.map((link) => (
               <FooterBottomLink key={link.label} label={link.label} href={link.href} onClick={link.onClick} />
             ))}

@@ -33,11 +33,11 @@ export default function MedSpaTemplate() {
         <div id="hero" data-section="hero">
           <HeroOverlayMarquee
             textAnimation="fade-blur"
-            tag="Aesthetic Medicine"
-            title="Where Science Meets Beauty"
-            description="Advanced aesthetic treatments in a serene, luxurious setting. Personalized neurotoxin and filler treatments delivered with precision and care by Ana Rodriguez, LVN."
-            primaryButton={{ text: "Book an Appointment", href: "#contact" }}
-            secondaryButton={{ text: "(555) 320-8800", href: "tel:5553208800" }}
+            tag="Luxury Concierge Aesthetics · Austin, TX"
+            title="Confidence is your best Accessory."
+            description="Luxury concierge aesthetics in Austin, TX. Natural, refined, and confident enhancements by Ana Rodriguez, LVN."
+            primaryButton={{ text: "Book on MySpaLive", href: "#contact" }}
+            secondaryButton={{ text: "512-638-5644", href: "tel:5126385644" }}
             imageSrc="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796163260505-0sn2z7q8.png"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
@@ -47,10 +47,10 @@ export default function MedSpaTemplate() {
             avatarsLabel="Trusted by 2,000+ clients"
             items={[
               { text: "Licensed LVN Nurse Injector", icon: ShieldCheck },
-              { text: "Same-Day Appointments", icon: Clock },
-              { text: "Precision Aesthetic Care", icon: Award },
-              { text: "Natural-Looking Results", icon: Heart },
-              { text: "FDA-Approved Treatments", icon: BadgeCheck },
+              { text: "Mobile Concierge Service", icon: Clock },
+              { text: "Austin, TX & Surrounding Areas", icon: Award },
+              { text: "Natural & Refined Enhancements", icon: Heart },
+              { text: "Booking via MySpaLive", icon: BadgeCheck },
             ]}
           />
         </div>
@@ -170,6 +170,9 @@ export default function MedSpaTemplate() {
 
         <FooterSimpleCard
           brand="Belle Âme Beauty Med Spa"
+          tagline="You deserve to feel like you."
+          subline="Licensed LVN nurse injector | By appointment only | Mobile concierge service"
+          disclaimer="Wellness services require appropriate screening and medical eligibility. Results vary."
           columns={[
             {
               title: "Treatments",
@@ -191,8 +194,9 @@ export default function MedSpaTemplate() {
             {
               title: "Contact",
               items: [
-                { label: "(555) 320-8800", href: "tel:5553208800" },
-                { label: "hello@belleamebeautymedspa.com", href: "mailto:hello@belleamebeautymedspa.com" },
+                { label: "512-638-5644", href: "tel:5126385644" },
+                { label: "belleame.1231@gmail.com", href: "mailto:belleame.1231@gmail.com" },
+                { label: "@Belle.ame_444", href: "https://instagram.com/Belle.ame_444" },
                 { label: "Austin, TX & Surrounding Areas" },
               ],
             },
