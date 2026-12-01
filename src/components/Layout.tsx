@@ -5,7 +5,7 @@ import { StyleProvider } from '@/components/ui/StyleProvider';
 import SiteBackgroundSlot from '@/components/ui/SiteBackgroundSlot';
 import FooterSimpleCard from "@/components/sections/footer/FooterSimpleCard";
 
-const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796164799186-s4vfexpo.png";
+const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796165361295-59g81afv.png";
 
 export default function Layout() {
   return (
