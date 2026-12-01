@@ -38,7 +38,7 @@ export default function MedSpaTemplate() {
             description="Advanced aesthetic treatments in a serene, luxurious setting. Our board-certified specialists deliver natural-looking results tailored to you."
             primaryButton={{ text: "Book an Appointment", href: "#contact" }}
             secondaryButton={{ text: "(555) 320-8800", href: "tel:5553208800" }}
-            imageSrc="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162860907-in9vldgn.jpg"
+            imageSrc="https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796163260505-0sn2z7q8.png"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796162702733-zjjsyg3s.png",
               "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp",
