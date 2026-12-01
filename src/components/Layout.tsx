@@ -17,6 +17,7 @@ export default function Layout() {
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "Results", href: "#results" },
+                  { name: "Reviews", href: "#testimonials" },
                   { name: "About", href: "#about" },
                   { name: "Contact", href: "#contact" },
                 ]}

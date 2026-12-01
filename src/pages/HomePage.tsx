@@ -4,7 +4,7 @@ import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import HeroOverlayMarquee from "@/components/sections/hero/HeroOverlayMarquee";
 import ServicesPricingCards from "@/components/sections/pricing/ServicesPricingCards";
 import FeaturesResultsComparison from "@/components/sections/features/FeaturesResultsComparison";
-import TestimonialTrustCard from "@/components/sections/testimonial/TestimonialTrustCard";
+import TestimonialRatingCards from "@/components/sections/testimonial/TestimonialRatingCards";
 import AboutPractitioner from "@/components/sections/about/AboutPractitioner";
 import FaqSimple from "@/components/sections/faq/FaqSimple";
 import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
@@ -85,16 +85,47 @@ export default function HomePage() {
         </div>
 
         <div id="testimonials" data-section="testimonials">
-          <TestimonialTrustCard
+          <TestimonialRatingCards
             textAnimation="fade-blur"
-            quote="The results are so natural — my friends just say I look well-rested. Ana at Belle Âme Beauty Med Spa made me feel completely comfortable from the first consultation."
-            rating={5}
-            author="Olivia M., Injectables Client"
-            avatars={[
-              { name: "Olivia M.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-1.webp?_wi=1" },
-              { name: "Rachel S.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-2.webp?_wi=1" },
-              { name: "Danielle K.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp?_wi=1" },
-              { name: "Sophia L.", imageSrc: "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-assistant-3.webp?_wi=2" },
+            tag="5.0 ★★★★★ Rating on Google"
+            title="5-Star Client Reviews"
+            description="Read verified 5-star Google reviews from clients who trust Ana Rodriguez, LVN for natural, refined aesthetic enhancements in Austin, TX."
+            testimonials={[
+              {
+                name: "Nicole",
+                role: "Google Review",
+                quote: "“From the moment I arrived, she was incredibly professional, welcoming, and made me feel so comfortable.”",
+                rating: 5,
+                imageSrc: "photo://portrait of client Nicole smiling",
+              },
+              {
+                name: "Diana Concepcion",
+                role: "Google Review",
+                quote: "“Everything looks so natural, refreshed, and beautifully balanced — exactly what I wanted!”",
+                rating: 5,
+                imageSrc: "photo://portrait of client Diana Concepcion smiling",
+              },
+              {
+                name: "Gia Rizzo",
+                role: "Google Review",
+                quote: "“She is incredibly professional, knowledgeable, gentle, and truly takes the time to listen to what you want.”",
+                rating: 5,
+                imageSrc: "photo://portrait of client Gia Rizzo smiling",
+              },
+              {
+                name: "Xiomara",
+                role: "Google Review",
+                quote: "“Great expereince getting Botox with Ana. She is the best and explains everything throughly!”",
+                rating: 5,
+                imageSrc: "photo://portrait of client Xiomara smiling",
+              },
+              {
+                name: "Ngoc Ngo",
+                role: "Google Review",
+                quote: "“Ana was phenomenal! Highly recommend!”",
+                rating: 5,
+                imageSrc: "photo://portrait of client Ngoc Ngo smiling",
+              },
             ]}
           />
         </div>
