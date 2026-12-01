@@ -13,6 +13,8 @@ import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterSimpleCard from "@/components/sections/footer/FooterSimpleCard";
 import "./theme.css";
 
+const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796164799186-s4vfexpo.png";
+
 export default function MedSpaTemplate() {
   return (
     <ReactLenis root>
@@ -21,6 +23,7 @@ export default function MedSpaTemplate() {
 
         <NavbarCentered
           logo="Belle Âme Beauty Med Spa"
+          logoImageSrc={LOGO_URL}
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Results", href: "#results" },
@@ -170,6 +173,7 @@ export default function MedSpaTemplate() {
 
         <FooterSimpleCard
           brand="Belle Âme Beauty Med Spa"
+          logoImageSrc={LOGO_URL}
           tagline="You deserve to feel like you."
           subline="Licensed LVN nurse injector | By appointment only | Mobile concierge service"
           disclaimer="Wellness services require appropriate screening and medical eligibility. Results vary."

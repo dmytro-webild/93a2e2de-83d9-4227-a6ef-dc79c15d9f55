@@ -6,6 +6,7 @@ import Button from "@/components/ui/Button";
 
 interface NavbarCenteredProps {
   logo: string;
+  logoImageSrc?: string;
   navItems: { name: string; href: string }[];
   ctaButton: { text: string; href: string };
 }
@@ -19,7 +20,7 @@ const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string, on
   onClose?.();
 };
 
-const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
+const NavbarCentered = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarCenteredProps) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -57,7 +58,17 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
         )}
       >
         <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
-          <a href="/" className="text-xl font-medium text-foreground">{logo}</a>
+          <a href="/" className="flex items-center gap-2.5">
+            {logoImageSrc ? (
+              <img
+                src={logoImageSrc}
+                alt={logo}
+                className="h-10 md:h-12 w-auto object-contain brightness-0 opacity-90 transition-opacity hover:opacity-100"
+              />
+            ) : (
+              <span className="text-xl font-medium text-foreground">{logo}</span>
+            )}
+          </a>
 
           <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-6">
             {navItems.map((item) => (
@@ -99,7 +110,17 @@ const NavbarCentered = ({ logo, navItems, ctaButton }: NavbarCenteredProps) => {
             className="md:hidden fixed z-1000 top-3 left-3 right-3 p-6 rounded card"
           >
             <div className="flex items-center justify-between mb-6">
-              <p className="text-xl text-foreground">Menu</p>
+              {logoImageSrc ? (
+                <a href="/" onClick={() => setMenuOpen(false)}>
+                  <img
+                    src={logoImageSrc}
+                    alt={logo}
+                    className="h-8 md:h-10 w-auto object-contain brightness-0 opacity-90"
+                  />
+                </a>
+              ) : (
+                <p className="text-xl text-foreground">Menu</p>
+              )}
               <div
                 className="flex items-center justify-center shrink-0 size-9 rounded cursor-pointer primary-button"
                 onClick={() => setMenuOpen(false)}
