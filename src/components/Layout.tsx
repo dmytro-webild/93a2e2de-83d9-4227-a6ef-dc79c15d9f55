@@ -18,6 +18,7 @@ export default function Layout() {
                   { name: "Services", href: "#services" },
                   { name: "Results", href: "#results" },
                   { name: "Reviews", href: "#testimonials" },
+                  { name: "Instagram", href: "#instagram" },
                   { name: "About", href: "#about" },
                   { name: "Contact", href: "#contact" },
                 ]}
@@ -55,7 +56,7 @@ export default function Layout() {
                     items: [
                       { label: "512-638-5644", href: "tel:5126385644" },
                       { label: "belleame.1231@gmail.com", href: "mailto:belleame.1231@gmail.com" },
-                      { label: "@Belle.ame_444", href: "https://instagram.com/Belle.ame_444" },
+                      { label: "@belle.ame_444", href: "https://www.instagram.com/belle.ame_444/" },
                       { label: "Austin, TX & Surrounding Areas" },
                     ],
                   },

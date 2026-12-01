@@ -6,6 +6,7 @@ import ServicesPricingCards from "@/components/sections/pricing/ServicesPricingC
 import FeaturesResultsComparison from "@/components/sections/features/FeaturesResultsComparison";
 import TestimonialRatingCards from "@/components/sections/testimonial/TestimonialRatingCards";
 import AboutPractitioner from "@/components/sections/about/AboutPractitioner";
+import InstagramGallery from "@/components/sections/social-proof/InstagramGallery";
 import FaqSimple from "@/components/sections/faq/FaqSimple";
 import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 
@@ -145,6 +146,44 @@ export default function HomePage() {
                 quote: "“Ana was phenomenal! Highly recommend!”",
                 rating: 5,
                 imageSrc: "https://img.b2bpic.net/free-photo/outdoor-summer-portrait-seductive-brunette-woman-with-wavy-hairs-pink-dress-posing-tropical_273443-659.jpg",
+              },
+            ]}
+          />
+        </div>
+
+        <div id="instagram" data-section="instagram">
+          <InstagramGallery
+            tag="@belle.ame_444"
+            title="Follow Us on Instagram"
+            description="Explore client transformations, treatment previews, and luxury aesthetic care with Ana Rodriguez, LVN."
+            instagramUrl="https://www.instagram.com/belle.ame_444/"
+            handle="@belle.ame_444"
+            textAnimation="fade-blur"
+            posts={[
+              {
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796167245994-zvyct62x.jpg",
+                alt: "Belle Âme Beauty Med Spa aesthetic injection procedure in Austin, TX",
+                caption: "Natural, refined neurotoxin & filler treatments",
+              },
+              {
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796167245995-8w71j2ie.jpg",
+                alt: "Belle Âme Med Spa lip enhancement transformation",
+                caption: "Juvederm lip definition & balance",
+              },
+              {
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796167245996-uuxfap4m.jpg",
+                alt: "Belle Âme Med Spa nurse injector consultation",
+                caption: "Mobile concierge aesthetic services in Austin, TX",
+              },
+              {
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796167245997-basfk1ox.jpg",
+                alt: "Belle Âme Med Spa cosmetic result preview",
+                caption: "Xeomin smoothing & subtle enhancements",
+              },
+              {
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3McmJote7dHrIkuIedSTOAYPhrK/uploaded-1796167245998-7i85jo5p.jpg",
+                alt: "Belle Âme Med Spa luxury aesthetic care post",
+                caption: "Follow @belle.ame_444 for updates & bookings",
               },
             ]}
           />
