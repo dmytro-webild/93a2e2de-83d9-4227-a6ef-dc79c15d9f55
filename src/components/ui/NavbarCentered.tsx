@@ -54,7 +54,7 @@ const NavbarCentered = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarCente
         data-section="navbar"
         className={cls(
           "fixed z-1000 top-0 left-0 w-full transition-all duration-500 ease-in-out",
-          isScrolled ? "h-15 bg-foreground/90 backdrop-blur-md shadow-sm" : "h-20 bg-background/0 backdrop-blur-0"
+          isScrolled ? "h-16 bg-foreground/90 backdrop-blur-md shadow-sm" : "h-24 bg-background/0 backdrop-blur-0"
         )}
       >
         <div className="relative mx-auto flex items-center justify-between h-full w-content-width">
@@ -63,7 +63,7 @@ const NavbarCentered = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarCente
               <img
                 src={logoImageSrc}
                 alt={logo}
-                className="h-12 md:h-16 max-h-[85%] w-auto object-contain brightness-0 invert opacity-95 transition-opacity hover:opacity-100"
+                className="h-14 md:h-20 max-h-[92%] w-auto object-contain brightness-0 invert opacity-95 transition-opacity hover:opacity-100"
               />
             ) : (
               <span className="text-xl font-medium text-background">{logo}</span>
