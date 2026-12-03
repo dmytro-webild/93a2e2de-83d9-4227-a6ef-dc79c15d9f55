@@ -81,7 +81,7 @@ const FeaturesResultsComparison = ({
             <div className="flex w-max animate-marquee-horizontal" style={{ animationDuration: "60s" }}>
               {duplicated.map((item, i) => (
                 <div key={i} className="shrink-0 w-80 md:w-120 2xl:w-140 mb-10 mr-3 md:mr-5 flex flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-                  <div className={cls("relative flex w-full", item.imageSrc ? "aspect-3/4" : "aspect-3/2")}>
+                  <div className="relative flex w-full aspect-3/2">
                     {item.imageSrc ? (
                       <div className="relative overflow-hidden w-full h-full rounded-lg">
                         <ImageOrVideo imageSrc={item.imageSrc} className="absolute inset-0 object-cover w-full h-full rounded-lg" />
